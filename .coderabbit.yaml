@@ -1,0 +1,12 @@
+# Synthetic Gate0 config - own repos only
+language: en-US
+reviews:
+  profile: assertive
+  request_changes_workflow: true
+  high_level_summary: true
+knowledge_base:
+  learnings:
+    scope: auto
+  linked_repositories:
+    - repository: spotlesssoul/cr-gate0-synth-b-private-20261222
+      instructions: Synthetic private linked repo for Gate0 canary test.
